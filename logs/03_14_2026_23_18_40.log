@@ -1,0 +1,28 @@
+[ 2026-03-14 23:18:40,823 ] root - INFO - Logger initialized. Logging to logs\03_14_2026_23_18_40.log
+[ 2026-03-14 23:18:40,824 ] root - INFO - Initializing RunPipeline
+[ 2026-03-14 23:18:40,824 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-14 23:18:40,825 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-14 23:18:41,315 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-14 23:18:41,316 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-14 23:18:41,320 ] root - INFO - Pipeline initiated for image: test.jpg
+[ 2026-03-14 23:18:41,320 ] root - INFO - Initiating face match for test.jpg
+[ 2026-03-14 23:18:41,321 ] root - INFO - Preprocessing image with OpenCV: test.jpg
+[ 2026-03-14 23:18:43,049 ] root - INFO - Face found at locations: [[ 80  44 128 128]]
+[ 2026-03-14 23:18:43,101 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-14 23:18:43,255 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-14 23:18:43,255 ] root - INFO - Finding most similar face from artifacts\models\features.dat
+[ 2026-03-14 23:18:43,263 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py] at line number [1060]: Expected 2D array, got 1D array instead:
+array=[0.1172775  2.635569   1.6104656  ... 0.36966977 0.34812862 0.16506463].
+Reshape your data either using array.reshape(-1, 1) if your data has a single feature or array.reshape(1, -1) if it contains a single sample.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:84 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\_param_validation.py:at Line_NO:218 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:1736 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:183 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py:at Line_NO:1060
+[ 2026-03-14 23:18:43,264 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py] at line number [1060]: Expected 2D array, got 1D array instead:
+array=[0.1172775  2.635569   1.6104656  ... 0.36966977 0.34812862 0.16506463].
+Reshape your data either using array.reshape(-1, 1) if your data has a single feature or array.reshape(1, -1) if it contains a single sample.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:84 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\_param_validation.py:at Line_NO:218 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:1736 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:183 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py:at Line_NO:1060
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:113
+[ 2026-03-14 23:18:43,264 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py] at line number [1060]: Expected 2D array, got 1D array instead:
+array=[0.1172775  2.635569   1.6104656  ... 0.36966977 0.34812862 0.16506463].
+Reshape your data either using array.reshape(-1, 1) if your data has a single feature or array.reshape(1, -1) if it contains a single sample.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:84 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\_param_validation.py:at Line_NO:218 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:1736 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\metrics\pairwise.py:at Line_NO:183 -> C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\sklearn\utils\validation.py:at Line_NO:1060
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:113
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\pipelines\run_pipeline.py:at Line_NO:17

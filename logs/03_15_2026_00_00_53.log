@@ -1,0 +1,108 @@
+[ 2026-03-15 00:00:53,498 ] root - INFO - Logger initialized. Logging to logs\03_15_2026_00_00_53.log
+[ 2026-03-15 00:01:00,784 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-15 00:01:09,373 ] python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+[ 2026-03-15 00:01:09,374 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+[ 2026-03-15 00:01:09,374 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[63:108]
+[ 2026-03-15 00:01:09,374 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[110:122]
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[124:134]
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[138:6159]
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_part_end with no data
+[ 2026-03-15 00:01:09,375 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-03-15 00:01:09,380 ] root - INFO - Initializing RunPipeline
+[ 2026-03-15 00:01:09,381 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-15 00:01:09,381 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-15 00:01:10,489 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-15 00:01:10,490 ] root - INFO - Pipeline initiated for image: artifacts/images/test2.jpg
+[ 2026-03-15 00:01:10,490 ] root - INFO - Initiating face match for artifacts/images/test2.jpg
+[ 2026-03-15 00:01:10,490 ] root - INFO - Preprocessing image with OpenCV: artifacts/images/test2.jpg
+[ 2026-03-15 00:01:10,887 ] root - INFO - Face found at locations: [[ 45  56 119 119]]
+[ 2026-03-15 00:01:10,958 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-15 00:01:11,174 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-15 00:01:11,174 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-15 00:01:15,797 ] root - INFO - Best match found at index 6605: Arshad_Warsi (Similarity: 0.6639)
+[ 2026-03-15 00:01:15,798 ] root - INFO - Matched image path: bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:01:15,834 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:01:15,835 ] root - INFO - Pipeline completed. Result: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:02:56,438 ] python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+[ 2026-03-15 00:02:56,439 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+[ 2026-03-15 00:02:56,439 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[63:108]
+[ 2026-03-15 00:02:56,439 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:02:56,440 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[110:122]
+[ 2026-03-15 00:02:56,440 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[124:134]
+[ 2026-03-15 00:02:56,440 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:02:56,440 ] python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+[ 2026-03-15 00:02:56,442 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[138:49152]
+[ 2026-03-15 00:02:56,443 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[0:81920]
+[ 2026-03-15 00:02:56,443 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[0:8109]
+[ 2026-03-15 00:02:56,444 ] python_multipart.multipart - DEBUG - Calling on_part_end with no data
+[ 2026-03-15 00:02:56,444 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-03-15 00:02:56,448 ] root - INFO - Initializing RunPipeline
+[ 2026-03-15 00:02:56,449 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-15 00:02:56,450 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-15 00:02:57,401 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-15 00:02:57,402 ] root - INFO - Pipeline initiated for image: artifacts/images/test3.jpg
+[ 2026-03-15 00:02:57,402 ] root - INFO - Initiating face match for artifacts/images/test3.jpg
+[ 2026-03-15 00:02:57,402 ] root - INFO - Preprocessing image with OpenCV: artifacts/images/test3.jpg
+[ 2026-03-15 00:02:57,475 ] root - INFO - Face found at locations: [[185  71 220 220]]
+[ 2026-03-15 00:02:57,481 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-15 00:02:57,632 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-15 00:02:57,633 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-15 00:02:59,372 ] root - INFO - Best match found at index 6605: Arshad_Warsi (Similarity: 0.6700)
+[ 2026-03-15 00:02:59,372 ] root - INFO - Matched image path: bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:02:59,384 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:02:59,384 ] root - INFO - Pipeline completed. Result: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:03:14,290 ] python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[63:107]
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[109:121]
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[123:133]
+[ 2026-03-15 00:03:14,291 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:03:14,292 ] python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+[ 2026-03-15 00:03:14,292 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[137:48672]
+[ 2026-03-15 00:03:14,292 ] python_multipart.multipart - DEBUG - Calling on_part_end with no data
+[ 2026-03-15 00:03:14,292 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-03-15 00:03:14,298 ] root - INFO - Initializing RunPipeline
+[ 2026-03-15 00:03:14,299 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-15 00:03:14,300 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-15 00:03:15,037 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-15 00:03:15,037 ] root - INFO - Pipeline initiated for image: artifacts/images/test.jpg
+[ 2026-03-15 00:03:15,038 ] root - INFO - Initiating face match for artifacts/images/test.jpg
+[ 2026-03-15 00:03:15,038 ] root - INFO - Preprocessing image with OpenCV: artifacts/images/test.jpg
+[ 2026-03-15 00:03:15,097 ] root - INFO - Face found at locations: [[ 80  44 128 128]]
+[ 2026-03-15 00:03:15,101 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-15 00:03:15,226 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-15 00:03:15,227 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-15 00:03:19,070 ] root - INFO - Best match found at index 1094: Shah_Rukh_Khan (Similarity: 0.6456)
+[ 2026-03-15 00:03:19,070 ] root - INFO - Matched image path: bollywood_celeb_faces/Shah_Rukh_Khan/Shah_Rukh_Khan.90.jpg
+[ 2026-03-15 00:03:19,114 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Shah_Rukh_Khan/Shah_Rukh_Khan.90.jpg
+[ 2026-03-15 00:03:19,115 ] root - INFO - Pipeline completed. Result: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Shah_Rukh_Khan/Shah_Rukh_Khan.90.jpg
+[ 2026-03-15 00:03:27,319 ] python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[63:108]
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[110:122]
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[124:134]
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[138:6159]
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_part_end with no data
+[ 2026-03-15 00:03:27,320 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-03-15 00:03:27,324 ] root - INFO - Initializing RunPipeline
+[ 2026-03-15 00:03:27,324 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-15 00:03:27,325 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-15 00:03:27,953 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-15 00:03:27,953 ] root - INFO - Pipeline initiated for image: artifacts/images/test2.jpg
+[ 2026-03-15 00:03:27,953 ] root - INFO - Initiating face match for artifacts/images/test2.jpg
+[ 2026-03-15 00:03:27,953 ] root - INFO - Preprocessing image with OpenCV: artifacts/images/test2.jpg
+[ 2026-03-15 00:03:28,006 ] root - INFO - Face found at locations: [[ 45  56 119 119]]
+[ 2026-03-15 00:03:28,010 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-15 00:03:28,127 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-15 00:03:28,128 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-15 00:03:31,339 ] root - INFO - Best match found at index 6605: Arshad_Warsi (Similarity: 0.6639)
+[ 2026-03-15 00:03:31,341 ] root - INFO - Matched image path: bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:03:31,390 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:03:31,391 ] root - INFO - Pipeline completed. Result: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg

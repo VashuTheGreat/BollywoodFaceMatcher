@@ -1,0 +1,13 @@
+[ 2026-03-14 23:19:42,081 ] root - INFO - Logger initialized. Logging to logs\03_14_2026_23_19_42.log
+[ 2026-03-14 23:19:42,083 ] root - INFO - Initializing RunPipeline
+[ 2026-03-14 23:19:42,084 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-14 23:19:42,084 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-14 23:19:42,535 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-14 23:19:42,535 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-14 23:19:42,540 ] root - INFO - Pipeline initiated for image: test.jpg
+[ 2026-03-14 23:19:42,540 ] root - INFO - Initiating face match for test.jpg
+[ 2026-03-14 23:19:42,540 ] root - INFO - Preprocessing image with OpenCV: test.jpg
+[ 2026-03-14 23:19:42,780 ] root - INFO - Face found at locations: [[ 80  44 128 128]]
+[ 2026-03-14 23:19:42,814 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-14 23:19:42,941 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-14 23:19:42,942 ] root - INFO - Finding most similar face from artifacts\models\features.dat

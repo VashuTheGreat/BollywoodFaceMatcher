@@ -1,0 +1,49 @@
+[ 2026-03-14 23:38:56,517 ] root - INFO - Logger initialized. Logging to logs\03_14_2026_23_38_56.log
+[ 2026-03-14 23:38:56,518 ] root - INFO - Initializing RunPipeline
+[ 2026-03-14 23:38:56,518 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-14 23:38:56,518 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-14 23:38:56,959 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-14 23:38:56,960 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-14 23:38:56,964 ] root - INFO - Pipeline initiated for image: test.jpg
+[ 2026-03-14 23:38:56,964 ] root - INFO - Initiating face match for test.jpg
+[ 2026-03-14 23:38:56,964 ] root - INFO - Preprocessing image with OpenCV: test.jpg
+[ 2026-03-14 23:38:57,198 ] root - INFO - Face found at locations: [[ 80  44 128 128]]
+[ 2026-03-14 23:38:57,232 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-14 23:38:57,370 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-14 23:38:57,370 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-14 23:38:57,373 ] root - ERROR - Error during similarity search: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+Please file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: 
+
+Unsupported operand 149
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+[ 2026-03-14 23:38:57,373 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\torch\serialization.py] at line number [1572]: Failed to find similar face: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+Please file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: 
+
+Unsupported operand 149
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+[ 2026-03-14 23:38:57,374 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py] at line number [116]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\torch\serialization.py] at line number [1572]: Failed to find similar face: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+Please file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: 
+
+Unsupported operand 149
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:116
+[ 2026-03-14 23:38:57,375 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py] at line number [116]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\torch\serialization.py] at line number [1572]: Failed to find similar face: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+Please file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: 
+
+Unsupported operand 149
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:116
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:140
+[ 2026-03-14 23:38:57,375 ] root - ERROR - Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\utils\asyncHandler.py] at line number [18]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py] at line number [116]: Error occurred in python script: [C:\Users\vansh\Projects\BollywoodFaceMatcher\.venv\Lib\site-packages\torch\serialization.py] at line number [1572]: Failed to find similar face: Weights only load failed. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+Please file an issue with the following so that we can make `weights_only=True` compatible with your use case: WeightsUnpickler error: 
+
+Unsupported operand 149
+
+Check the documentation of torch.load to learn more about types accepted by default with weights_only https://pytorch.org/docs/stable/generated/torch.load.html.
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:116
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\components\match_face.py:at Line_NO:140
+[Error Trace]: C:\Users\vansh\Projects\BollywoodFaceMatcher\src\BollyWoodFaceMatcher\pipelines\run_pipeline.py:at Line_NO:17

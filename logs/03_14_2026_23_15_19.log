@@ -1,0 +1,5 @@
+[ 2026-03-14 23:15:19,511 ] root - INFO - Logger initialized. Logging to logs\03_14_2026_23_15_19.log
+[ 2026-03-14 23:16:39,792 ] numexpr.utils - INFO - NumExpr defaulting to 12 threads.
+[ 2026-03-14 23:16:47,205 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-14 23:16:47,209 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-14 23:16:47,209 ] root - INFO - Loading ResNet50 model for feature extraction on cpu

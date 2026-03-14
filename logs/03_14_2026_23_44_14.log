@@ -1,0 +1,17 @@
+[ 2026-03-14 23:44:14,315 ] root - INFO - Logger initialized. Logging to logs\03_14_2026_23_44_14.log
+[ 2026-03-14 23:44:14,316 ] root - INFO - Initializing RunPipeline
+[ 2026-03-14 23:44:14,316 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-14 23:44:14,317 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-14 23:44:14,804 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-14 23:44:14,805 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-14 23:44:14,808 ] root - INFO - Pipeline initiated for image: test.jpg
+[ 2026-03-14 23:44:14,808 ] root - INFO - Initiating face match for test.jpg
+[ 2026-03-14 23:44:14,809 ] root - INFO - Preprocessing image with OpenCV: test.jpg
+[ 2026-03-14 23:44:15,044 ] root - INFO - Face found at locations: [[ 80  44 128 128]]
+[ 2026-03-14 23:44:15,075 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-14 23:44:15,211 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-14 23:44:15,212 ] root - INFO - Finding most similar face from artifacts\models\feature.pkl
+[ 2026-03-14 23:44:16,594 ] root - INFO - Best match found at index 1094: Shah_Rukh_Khan (Similarity: 0.6456)
+[ 2026-03-14 23:44:16,594 ] root - INFO - Matched image path: bollywood_celeb_faces/Shah_Rukh_Khan/Shah_Rukh_Khan.90.jpg
+[ 2026-03-14 23:44:16,611 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/Shah_Rukh_Khan
+[ 2026-03-14 23:44:16,611 ] root - INFO - Pipeline completed. Result: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/Shah_Rukh_Khan

@@ -1,0 +1,35 @@
+[ 2026-03-15 00:10:58,126 ] root - INFO - Logger initialized. Logging to logs\03_15_2026_00_10_58.log
+[ 2026-03-15 00:11:02,353 ] asyncio - DEBUG - Using proactor: IocpProactor
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[63:108]
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_header_field with data[110:122]
+[ 2026-03-15 00:11:10,963 ] python_multipart.multipart - DEBUG - Calling on_header_value with data[124:134]
+[ 2026-03-15 00:11:10,964 ] python_multipart.multipart - DEBUG - Calling on_header_end with no data
+[ 2026-03-15 00:11:10,964 ] python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+[ 2026-03-15 00:11:10,964 ] python_multipart.multipart - DEBUG - Calling on_part_data with data[138:6159]
+[ 2026-03-15 00:11:10,964 ] python_multipart.multipart - DEBUG - Calling on_part_end with no data
+[ 2026-03-15 00:11:10,965 ] python_multipart.multipart - DEBUG - Calling on_end with no data
+[ 2026-03-15 00:11:10,968 ] root - INFO - Initializing RunPipeline
+[ 2026-03-15 00:11:10,969 ] root - INFO - Initializing FaceMatcher component
+[ 2026-03-15 00:11:10,970 ] root - INFO - Loading ResNet50 model for feature extraction on cpu
+[ 2026-03-15 00:11:12,081 ] root - INFO - Initializing HuggingFace data access
+[ 2026-03-15 00:11:12,082 ] root - INFO - Pipeline initiated for image: artifacts/images/test2.jpg
+[ 2026-03-15 00:11:12,082 ] root - INFO - Initiating face match for artifacts/images/test2.jpg
+[ 2026-03-15 00:11:12,083 ] root - INFO - Preprocessing image with OpenCV: artifacts/images/test2.jpg
+[ 2026-03-15 00:11:12,428 ] root - INFO - Face found at locations: [[ 45  56 119 119]]
+[ 2026-03-15 00:11:12,529 ] root - INFO - Extracting features from preprocessed image
+[ 2026-03-15 00:11:12,781 ] root - INFO - Features extracted successfully, performing similarity search
+[ 2026-03-15 00:11:12,781 ] root - INFO - Finding top 5 similar faces from artifacts\models\feature.pkl
+[ 2026-03-15 00:11:16,062 ] root - INFO - Match: Arshad_Warsi (Similarity: 0.6816)
+[ 2026-03-15 00:11:16,063 ] root - INFO - Match: Sidharth_Malhotra (Similarity: 0.6811)
+[ 2026-03-15 00:11:16,064 ] root - INFO - Match: Arshad_Warsi (Similarity: 0.6810)
+[ 2026-03-15 00:11:16,064 ] root - INFO - Match: Shah_Rukh_Khan (Similarity: 0.6810)
+[ 2026-03-15 00:11:16,065 ] root - INFO - Match: Asin (Similarity: 0.6809)
+[ 2026-03-15 00:11:16,121 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.217.jpg
+[ 2026-03-15 00:11:16,121 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Sidharth_Malhotra/Sidharth_Malhotra.74.jpg
+[ 2026-03-15 00:11:16,123 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Arshad_Warsi/Arshad_Warsi.308.jpg
+[ 2026-03-15 00:11:16,124 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Shah_Rukh_Khan/Shah_Rukh_Khan.90.jpg
+[ 2026-03-15 00:11:16,124 ] root - INFO - Generated complete URL: https://huggingface.co/datasets/VashuTheGreat2/bollywood_celeb_faces/resolve/main/bollywood_celeb_faces/bollywood_celeb_faces/Asin/Asin.185.jpg
+[ 2026-03-15 00:11:16,125 ] root - INFO - Pipeline completed with 5 results.
